@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Play, ExternalLink, Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 
 const Accueil = () => {
@@ -6,19 +6,19 @@ const Accueil = () => {
     {
       title: 'Interview avec Stan Zeze',
       url: 'https://youtu.be/WWqok58YT64?si=XojcGS2cjmkGmmyn',
-      thumbnail: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800',
+      thumbnail: '/1.png',
       description: 'Une conversation inspirante sur l\'entrepreneuriat en Afrique'
     },
     {
       title: 'Interview avec Thione Niang',
       url: 'https://youtu.be/92dk-CU7qoY?si=lCIBk8U6VMO20FSJ',
-      thumbnail: 'https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800',
+      thumbnail: '/2.png',
       description: 'Découvrez les secrets du succès entrepreneurial'
     },
     {
       title: 'Interview avec Sefora Kodjo',
       url: 'https://youtu.be/rcxnhfLHMRY?si=MrawQJMw1PCaWbVm',
-      thumbnail: 'https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800',
+      thumbnail: '/3.png',
       description: 'Leadership féminin et innovation en Afrique'
     }
   ];
